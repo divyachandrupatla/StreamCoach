@@ -28,8 +28,3 @@ Clone repo:
 git clone https://github.com/YOUR_USERNAME/StreamCoach.git
 cd StreamCoach
 
-
-**## result**
-
-<img width="935" height="945" alt="image" src="https://github.com/user-attachments/assets/30aa8faa-eedc-43b0-8653-9309eabb7fcf" />
-
